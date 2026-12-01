@@ -1,0 +1,15 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "Kuge\Bionic body-Rise\2040 US Soldier\Land Warrior 2.0\Tankcrew/goggleglass_col"
+	"$bumpmap"    "Kuge\Bionic body-Rise\2040 US Soldier\Land Warrior 2.0\Tankcrew/goggleglass_nml"
+	"$phong" "1"
+	"$nocull" "0"
+	"$phongexponent" "25"
+	"$phongalbedotint" "1"
+	"$phongboost" "0.30"
+	"$phongfresnelranges" "[5 7 8]"
+	"$lightwarptexture" "Kuge\Bionic body-Rise\2040 US Soldier\Land Warrior 2.0/Clothes_wrp"
+	"$phongexponenttexture" "Kuge\Bionic body-Rise\2040 US Soldier\Land Warrior 2.0\Tankcrew/goggleglass_mask"
+	"$translucent" "1"
+	"$ambientocclusion" "0"
+}

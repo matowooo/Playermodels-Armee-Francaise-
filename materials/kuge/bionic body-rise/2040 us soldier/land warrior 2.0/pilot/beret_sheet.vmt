@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" 	"kuge\bionic body-rise\2040 us soldier\land warrior 2.0\pilot/beret_sheet"
+                "$bumpmap"           "Kuge\Bionic body-Rise\2040 US Soldier\Land Warrior 2.0\Pilot/beret_sheet_nml"
+	"$basealphaenvmapmask" 1
+	"$halflambert" 1
+	"$nocull" 1
+}

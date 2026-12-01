@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "infranterie/tecpack_30l_mat2_med"
+	"$color2" "[0.85 0.85 0.85]"
+             //"$selfillum" "1"
+             //"$selfillummaskscale" "15"
+             //"$selfillummask" "/chr_ying_main_emi"
+}

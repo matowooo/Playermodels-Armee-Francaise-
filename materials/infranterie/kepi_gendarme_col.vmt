@@ -1,0 +1,5 @@
+VertexLitGeneric
+{
+	$basetexture "infranterie/kepi_gendarme_col"
+	$bumpmap "infranterie/kepi_gendarme_n"
+}

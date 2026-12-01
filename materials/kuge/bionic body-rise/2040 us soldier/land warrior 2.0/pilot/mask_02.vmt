@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "kuge\bionic body-rise\2040 us soldier\land warrior 2.0\pilot\mask_02"
+
+	"$blendTintByBaseAlpha"	"1"
+	$normalmapalphaenvmapmask 1
+
+}

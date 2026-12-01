@@ -1,0 +1,8 @@
+VertexLitGeneric
+{
+	$basetexture "infranterie/kepi_col"
+	$bumpmap "infranterie/kepi_normal"
+	$envmap "env_cubemap"
+	$normalmapalphaenvmapmask 1
+	$envmaptint "[0.10 0.10 0.10]"
+}

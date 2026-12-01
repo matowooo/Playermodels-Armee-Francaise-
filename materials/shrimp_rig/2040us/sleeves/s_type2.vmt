@@ -1,0 +1,22 @@
+//Shrimp's stupid vmt config
+
+"VertexlitGeneric"
+{
+
+
+	"$basetexture"	"shrimp_rig/2040us/sleeves/s_type2"
+	"$bumpmap"	"shrimp_rig/2040us/sleeves/s_type_n"
+	"$phongexponenttexture"	"shrimp_rig/2040us/sleeves/s_type_m"
+
+
+	"$rimlight"	"1"
+	"$rimlightexponent"	"50"
+
+
+	$phong "1"
+	$phongboost ".05"
+	$phongexponent	"25"
+	$phongfresnelranges "[1 2 4]"
+	$phongalbedotint "1"
+}
+

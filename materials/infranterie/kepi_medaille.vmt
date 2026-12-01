@@ -1,0 +1,7 @@
+VertexLitGeneric
+{
+	$basetexture "infranterie/kepi_medaille"
+	$bumpmap "infranterie/kepi_medaille_n"
+	
+	$alphatest 1
+}

@@ -1,0 +1,17 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "kuge\bionic body-rise\2040 us soldier\land warrior 2.0\tankcrew\cvc_Liner"	
+	"$bumpmap" "kuge\bionic body-rise\2040 us soldier\land warrior 2.0\tankcrew\cvc_Liner_n"
+	"$surfaceprop" "metal"
+	"$nocull" "1"
+	"$halflambert" "1"
+
+}
+
+
+
+
+
+
+
+

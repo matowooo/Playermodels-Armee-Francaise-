@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "infranterie/jacket"
+	"$bumpmap" "infranterie/jacket_normal"
+	"$envmapmask" "infranterie/jacket_specular"
+}

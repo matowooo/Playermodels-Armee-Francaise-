@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/eliot/us-army/generals/jacket_blue"
+	"$bumpmap" "models/eliot/us-army/generals/jacket_normal"
+	"$envmapmask" "models/us-army/generals/jacket_specular"
+	"$detail" "models/eliot/us-army/generals/detail_cloth_eliot"
+}

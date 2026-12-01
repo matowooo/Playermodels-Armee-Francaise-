@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "infranterie/er328_co"
+	"$color2" "[0.85 0.85 0.85]"
+             //"$selfillum" "1"
+             //"$selfillummaskscale" "15"
+             //"$selfillummask" "/chr_ying_main_emi"
+}

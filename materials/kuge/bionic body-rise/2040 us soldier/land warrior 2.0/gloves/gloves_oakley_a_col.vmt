@@ -1,0 +1,34 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "Kuge\Bionic body-Rise\2040 US Soldier\Land Warrior 2.0\Gloves/gloves_oakley_a_col"
+	"$bumpmap" "Kuge\Bionic body-Rise\2040 US Soldier\Land Warrior 2.0\Gloves/gloves_oakley_nml"
+	"$color2" "[1.00 0.985 0.965]"
+             //"$selfillum" "1"
+             //"$selfillummaskscale" "15"
+             //"$selfillummask" "/chr_ying_main_emi"
+	
+	"$normalmapalphaenvmapmask" "1"				
+	"$envmap" "env_cubemap"							
+	"$envmapsaturation" "1"
+	"$envmaptint" "[.035 .035 .035]"					
+ 	"$envmapFresnel" "1"					
+
+	"$nocull" "1"	
+
+             //"ReflectionsDir
+
+	"$phong" "1"	
+	"$phongboost" "1.25"
+             //"$phongexponent" "6"	
+	"$phongexponenttexture" "Kuge\Bionic body-Rise\2040 US Soldier\Land Warrior 2.0\Gloves/gloves_oakley_mask"
+
+              //"$phongwarptexture" "Kuge\PLA-2045\Shared/phongwarp2"		
+	"$lightwarptexture" "Kuge\PLA-2045\Shared/lightwarp_soft"
+	"$phongtint" "[1 1 .9]"
+	"$phongfresnelranges" "[.2 .5 5]"
+
+             //"$PhongAlbedoTint" "1"
+	"$rimlight" "1"
+	"$rimlightboost" "0.35"
+             //"$rimmask" "1"
+}
